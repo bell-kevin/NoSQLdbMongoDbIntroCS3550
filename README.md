@@ -1,6 +1,18 @@
 <a name="readme-top"></a>
 
-# 
+# LA NoSQL databases + Mongo DB Introduction
+
+
+    Finish the implementation discussed in Mongo DB Insert video. Submit the mongo queries in first_last_mongo_insert.txt
+    
+    Finish the implementation discussed in Mongo DB Basic Query video. Submit the mongo queries in first_last_mong_select.txt
+
+Submission:
+
+    first_last_mongo_insert.txt
+    
+    first_last_mongo_select.txt
+
 
 --------------------------------------------------------------------------------------------------------------------------
 == We're Using GitHub Under Protest ==
